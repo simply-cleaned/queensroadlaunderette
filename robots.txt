@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://queensroadlaunderette.co.uk/sitemap.xml
